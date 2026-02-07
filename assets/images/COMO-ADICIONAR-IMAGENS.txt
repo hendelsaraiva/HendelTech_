@@ -1,0 +1,47 @@
+============================================
+  HENDELTECH - Como adicionar imagens
+============================================
+
+Coloque os arquivos nesta pasta (assets/images/) com os nomes abaixo.
+Formatos recomendados: JPG ou PNG. Tamanhos sugeridos para melhor carregamento.
+
+--- Obrigatório (se quiser exibir) ---
+
+  logo.png
+  • Logo da HendelTech no menu (cabeça do site).
+  • Sugestão: até 200px de largura, fundo transparente (PNG).
+
+  banner.jpg
+  • Imagem de fundo da primeira tela (Hero).
+  • Sugestão: 1920x1080 px ou maior, paisagem.
+
+--- Serviços (uma por card) ---
+
+  servico-1.jpg   → Manutenção de computadores e notebooks
+  servico-2.jpg   → Formatação e instalação de sistemas
+  servico-3.jpg   → Troca de peças
+  servico-4.jpg   → Suporte técnico
+
+  Sugestão: 600x400 px cada.
+
+--- Sobre ---
+
+  sobre.jpg
+  • Foto da empresa, equipe ou ambiente.
+  • Sugestão: 800x500 px.
+
+--- Galeria (até 6 imagens) ---
+
+  galeria-1.jpg
+  galeria-2.jpg
+  galeria-3.jpg
+  galeria-4.jpg
+  galeria-5.jpg
+  galeria-6.jpg
+
+  Sugestão: 800x600 px cada.
+
+============================================
+Se um arquivo não existir, o site continua
+funcionando: o texto ou ícone aparece no lugar.
+============================================
